@@ -19,11 +19,13 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
   margin: 0;
-  min-width: 320px;
+  min-width: 0;
+  overflow-x: hidden;
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 16px;
   color: var(--ink);
@@ -396,6 +398,72 @@ body::before {
 }
 
 @media (max-width: 519px) {
+  .invitation {
+    padding: 14px 18px;
+  }
+
+  .card {
+    width: min(calc(100vw - 42px), 720px);
+    max-width: calc(100vw - 42px);
+    min-height: calc(100dvh - 28px);
+  }
+
+  .flora {
+    z-index: 3;
+  }
+
+  .flora img {
+    opacity: 0.78;
+  }
+
+  .flora--top-left {
+    top: 36px;
+    left: -72px;
+    width: 152px;
+    height: 178px;
+    transform: rotate(22deg) scaleX(-1);
+  }
+
+  .flora--left-middle {
+    top: 36%;
+    left: -82px;
+    width: 166px;
+    height: 206px;
+    transform: rotate(16deg) scaleX(-1);
+  }
+
+  .flora--bottom-left {
+    bottom: 10px;
+    left: -74px;
+    width: 150px;
+    height: 178px;
+    transform: rotate(-20deg);
+  }
+
+  .flora--top-right {
+    top: 42px;
+    right: -28px;
+    width: 152px;
+    height: 178px;
+    transform: rotate(-22deg);
+  }
+
+  .flora--right-middle {
+    top: 37%;
+    right: -34px;
+    width: 172px;
+    height: 212px;
+    transform: rotate(-16deg);
+  }
+
+  .flora--bottom-right {
+    right: -30px;
+    bottom: 10px;
+    width: 150px;
+    height: 178px;
+    transform: rotate(20deg) scaleX(-1);
+  }
+
   .message,
   .date-block,
   .countdown {
@@ -540,24 +608,96 @@ body::before {
 
 @media (max-width: 374px) {
   .invitation {
-    padding-inline: 6px;
+    padding-inline: 12px;
   }
 
   .card {
-    padding-inline: 12px;
+    width: min(calc(100vw - 28px), 720px);
+    max-width: calc(100vw - 28px);
+    padding-inline: 10px;
+  }
+
+  .eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-number__digit,
+  .hero-number__zero {
+    font-size: clamp(6.2rem, 30vw, 6.8rem);
+  }
+
+  .hero-script {
+    font-size: clamp(1.72rem, 8vw, 1.95rem);
+  }
+
+  .message,
+  .date-block,
+  .countdown {
+    width: min(100%, 252px);
+  }
+
+  .message p {
+    font-size: 0.82rem;
+    letter-spacing: 0.015em;
+  }
+
+  .message h1 {
+    font-size: 1.55rem;
+  }
+
+  .flora--top-left,
+  .flora--top-right {
+    width: 136px;
+    height: 160px;
+  }
+
+  .flora--left-middle,
+  .flora--right-middle {
+    width: 148px;
+    height: 188px;
+  }
+
+  .flora--bottom-left,
+  .flora--bottom-right {
+    width: 134px;
+    height: 160px;
   }
 
   .date-block__line {
     gap: 7px;
+    grid-template-columns: minmax(66px, 1fr) auto minmax(66px, 1fr);
   }
 
   .date-block__line span {
-    font-size: 0.92rem;
-    letter-spacing: 0.04em;
+    min-height: 38px;
+    font-size: 0.72rem;
+    letter-spacing: 0.01em;
+  }
+
+  .date-block__line strong {
+    font-size: 3.45rem;
+  }
+
+  .date-block__place,
+  .countdown h2 {
+    font-size: 1.12rem;
   }
 
   .countdown__grid {
     gap: 8px;
+  }
+
+  .countdown__item {
+    min-height: 88px;
+  }
+
+  .countdown__value {
+    font-size: 1.95rem;
+  }
+
+  .countdown__label {
+    font-size: 0.68rem;
   }
 }
 
