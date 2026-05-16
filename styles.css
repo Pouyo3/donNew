@@ -227,6 +227,15 @@ body::before {
   overflow-wrap: anywhere;
 }
 
+.address-number {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 0.72em;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  vertical-align: 0.04em;
+}
+
 .countdown {
   width: min(100%, 580px);
   max-width: 100%;
